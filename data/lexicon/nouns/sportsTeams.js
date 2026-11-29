@@ -33,7 +33,6 @@ export default [
   'white sox',
   'astros',
   'dodgers',
-  'mets',
   'yankees',
   'phillies',
   'padres',

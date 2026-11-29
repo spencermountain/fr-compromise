@@ -62,4 +62,6 @@ export default [
   'environs',//vicinity
   'fumerolles',//gas
   'noces',//wedding
+  // plural-only
+  'mathématiques',
 ]

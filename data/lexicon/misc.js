@@ -1,7 +1,7 @@
 export default {
   n: 'Negative',
   ne: 'Negative',
-  ni: 'Negative',
+  ni: 'Conjunction',
   aucun: 'Negative',
 
   se: 'Auxiliary',
@@ -13,17 +13,12 @@ export default {
 
   // questions
   ou: 'Conjunction',
-  qui: 'Preposition',
-  que: 'Preposition',
   a: 'Preposition',
   ces: 'Determiner',
   cette: 'Determiner',
 
 
-  quelle: 'QuestionWord',
-  // que: 'QuestionWord',
   qu: 'QuestionWord',
-  quand: 'QuestionWord',
 
   '&': 'Conjunction',
 

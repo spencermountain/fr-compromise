@@ -12,6 +12,22 @@ const exceptions = new Set([
   'repas',
   'sens',
   'succès',
+  'temps',
+  'printemps',
+  'cas',
+  'dos',
+  'tas',
+  'cours',
+  'secours',
+  'concours',
+  'parcours',
+  'jus',
+  'refus',
+  'abus',
+  'virus',
+  'campus',
+  'anglais',
+  'bois',
 ])
 // determiners that give-away the noun's number
 const pluralDets = new Set(['les', 'des', 'ces', 'quelques', 'plusieurs', 'mes', 'tes', 'ses', 'nos', 'vos', 'leurs'])
@@ -27,7 +43,7 @@ const nounPlurals = function (terms, i, world) {
   const tags = term.tags
   const str = term.implicit || term.normal || term.text || ''
   if (tags.has('Noun')) {
-    if (tags.has('Pronoun') || tags.has('ProperNoun') || tags.has('Uncountable') || tags.has('Date') || tags.has('Possessive')) {
+    if (tags.has('Pronoun') || tags.has('ProperNoun') || tags.has('Date') || tags.has('Possessive')) {
       return null
     }
     // 'les chevaux', 'le prix' - trust the determiner over any suffix-guess
@@ -39,6 +55,13 @@ const nounPlurals = function (terms, i, world) {
       if (singularDets.has(lastStr)) {
         return setTag([term], 'Singular', world, false, '3-singular-det')
       }
+    }
+    // our uncountable nouns are ones only used in the plural - 'les vacances', 'sans bagages'
+    if (tags.has('Uncountable')) {
+      if (pluralEnd.test(str) && !exceptions.has(str)) {
+        return setTag([term], 'PluralNoun', world, false, '3-plural-uncountable')
+      }
+      return null
     }
     if (exceptions.has(str)) {
       return setTag([term], 'Singular', world, false, '3-plural-guess')

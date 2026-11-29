@@ -268,7 +268,6 @@ export default [
   'romanichel',
   'réalisateur',
   'rédacteur',
-  'régional',
   'rôdeur',
   'rôtisseur',
   'sacristain',
@@ -351,7 +350,6 @@ export default [
   'rêve', //dream
   'œuf', //egg
   'employé', //employee
-  'tout le monde', //everyone
   'tout', //everything
   'fait', //fact
   'fée', //fairy
@@ -528,8 +526,6 @@ export default [
   'durée', //duration
   'employé', //employee
   'ennemi', //enemy
-  'tout le monde', //everybody
-  'tout le monde', //everyone
   'tout', //everything
   'tissu', //fabric
   'fée', //fairy
@@ -573,4 +569,6 @@ export default [
   'traité', //treaty
   'aile', //wing
   'hier', //yesterday
+  // either gender
+  'poste',
 ]

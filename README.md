@@ -1,7 +1,8 @@
 <div align="center">
   <img height="15px" src="https://user-images.githubusercontent.com/399657/68221862-17ceb980-ffb8-11e9-87d4-7b30b6488f16.png"/>
   <div><b>fr-compromise</b></div>
-  <img src="https://user-images.githubusercontent.com/399657/68222691-6597f180-ffb9-11e9-8a32-a7f38aa8bded.png"/>
+  <img width="300" height="8" alt="image" src="https://github.com/user-attachments/assets/978ebaaa-f8e1-47a8-95df-70af56a362aa" />
+  <!--<img src="https://user-images.githubusercontent.com/399657/68222691-6597f180-ffb9-11e9-8a32-a7f38aa8bded.png"/>-->
   <div>linguistique computationnelle modeste</div>
   <div><code>npm install fr-compromise</code></div>
   <div align="center">
@@ -35,10 +36,9 @@
 <!-- spacer -->
 <img height="85px" src="https://user-images.githubusercontent.com/399657/68221862-17ceb980-ffb8-11e9-87d4-7b30b6488f16.png"/>
 
-
 `fr-compromise` est un port de [compromise](https://github.com/nlp-compromise/compromise) en français
 
-L'objectif de ce projet est de fournir un petit POS-tagger de base basé sur des règles. 
+L'objectif de ce projet est de fournir un petit POS-tagger de base basé sur des règles.
 
 <p><i ><sub>
   (this project is a small, basic, rules-based POS tagger!)
@@ -55,21 +55,31 @@ doc.match('#Noun').out('array')
 // [ 'je', 'avenue', 'cœur', 'inconnu' ]
 ```
 
+### Documentation
+
+- [Introduction](./docs/index.md)
+- [Jeu d'étiquettes](./docs/tagset.md)
+- [Syntaxe des motifs](./docs/match.md)
+- [API](./docs/api.md)
+- [Contribuer](./docs/contributing.md)
+
 <!-- spacer -->
 <img height="15px" src="https://user-images.githubusercontent.com/399657/68221862-17ceb980-ffb8-11e9-87d4-7b30b6488f16.png"/>
 
 ou côté client:
+
 ```html
 <script src="https://unpkg.com/fr-compromise"></script>
 <script>
   let txt = `J'avais envie de dire bonjour à n'importe qui`
-  let doc = frCompromise(txt) // espace de noms global 
+  let doc = frCompromise(txt) // espace de noms global
   console.log(doc.sentences(1).json())
   // { text:'J'avais...', terms:[ ... ] }
 </script>
 ```
 
 ## API
+
 **fr-compromise** inclut toutes les méthodes de `compromise/one`:
 
 <details>
@@ -187,13 +197,11 @@ _(match methods use the [match-syntax](https://docs.compromise.cool/compromise-m
 - **[.normalize({})](https://observablehq.com/@spencermountain/compromise-normalization)** - clean-up the text in various ways
 - **[.unique()](https://observablehq.com/@spencermountain/compromise-sorting)** - remove any duplicate matches
 
-
 ##### Lib
 
 _(these methods are on the main `nlp` object)_
 
 - **[nlp.tokenize(str)](https://observablehq.com/@spencermountain/compromise-tokenization)** - parse text without running POS-tagging
-- **[nlp.lazy(str, match)](https://observablehq.com/@spencermountain/compromise-performance)** - scan through a text with minimal analysis
 - **[nlp.plugin({})](https://observablehq.com/@spencermountain/compromise-constructor-methods)** - mix in a compromise-plugin
 - **[nlp.parseMatch(str)](https://observablehq.com/@spencermountain/compromise-constructor-methods)** - pre-parse any match statements into json
 - **[nlp.world()](https://observablehq.com/@spencermountain/compromise-constructor-methods)** - grab or change library internals
@@ -211,7 +219,6 @@ _(these methods are on the main `nlp` object)_
 
 <!-- spacer -->
 <img height="30px" src="https://user-images.githubusercontent.com/399657/68221862-17ceb980-ffb8-11e9-87d4-7b30b6488f16.png"/>
-  
 
 </details>
 
@@ -224,9 +231,10 @@ _(these methods are on the main `nlp` object)_
 <!-- spacer -->
 <img height="30px" src="https://user-images.githubusercontent.com/399657/68221862-17ceb980-ffb8-11e9-87d4-7b30b6488f16.png"/>
 
-
 ### Les Numeros:
+
 fr-compromise peut analyser les nombres écrits et numériques:
+
 ```js
 let doc = nlp(`j'ai moins quarante dollars`).debug()
 doc.numbers().add(50)
@@ -244,9 +252,11 @@ doc.text()
 <img height="30px" src="https://user-images.githubusercontent.com/399657/68221862-17ceb980-ffb8-11e9-87d4-7b30b6488f16.png"/>
 
 ### Lemmatisation:
+
 il peut conjuguer des mots à leur racine:
+
 ```js
-let doc=nlp('Nous jetons les chaussures')
+let doc = nlp('Nous jetons les chaussures')
 doc.compute('root')
 doc.found('{jeter} les {chaussure}')
 // true
@@ -259,14 +269,16 @@ doc.found('{jeter} les {chaussure}')
 <img height="85px" src="https://user-images.githubusercontent.com/399657/68221862-17ceb980-ffb8-11e9-87d4-7b30b6488f16.png"/>
 
 ### Analyse de date:
+
 à l'aide le plugin `fr-compromise-dates`, il peut transformer des dates en langage naturel en dates au format ISO
+
 ```js
 import plg from 'fr-compromise-dates'
 nlp.plugin(plg)
 let opts = { timezone: 'UTC', today: '2023-03-02' }
 
-let doc=nlp('Je peux emprunter votre voiture entre le 2 mai et le 14 juillets')
-let res=doc.dates().json()[0]
+let doc = nlp('Je peux emprunter votre voiture entre le 2 mai et le 14 juillets')
+let res = doc.dates().json()[0]
 /*
   {
     text: 'entre le 2 mai et le 14 juillet',
@@ -287,11 +299,12 @@ let res=doc.dates().json()[0]
 <!-- spacer -->
 <img height="85px" src="https://user-images.githubusercontent.com/399657/68221862-17ceb980-ffb8-11e9-87d4-7b30b6488f16.png"/>
 
-
 ### Contribuant
+
 Veuillez rejoindre pour aider! - please join to help!
 
-*help with first PR[1](https://github.com/spencermountain/compromise/wiki/Contributing)*
+_help with first PR[1](https://github.com/spencermountain/compromise/wiki/Contributing)_
+
 ```
 git clone https://github.com/nlp-compromise/fr-compromise.git
 cd fr-compromise
@@ -305,11 +318,13 @@ npm watch
 </div>
 
 ## Voir aussi
+
 - &nbsp; **[benob/french-tagger](https://github.com/benob/french-tagger)** - python french tagger
 - &nbsp; **[opennlp-french](https://opennlp.apache.org/)** - Java tagger w/ french model
 - &nbsp; **[TreeTagger](https://www.cis.uni-muenchen.de/~schmid/tools/TreeTagger/)** - Perl tagger w/ french model
 
 MIT
+
 ### TypeScript
 
 Both ESM imports and CommonJS `import = require()` are supported. CommonJS typings require TypeScript 5.3 or newer.
