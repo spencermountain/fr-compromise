@@ -16527,7 +16527,7 @@ designate
     api
   };
 
-  var version = '0.3.2';
+  var version = '0.4.0';
 
   // french word-rules for .clauses() - the method itself comes from compromise/shared
   const clauses = {

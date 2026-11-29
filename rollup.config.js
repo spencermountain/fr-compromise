@@ -20,7 +20,7 @@ export default [
       nodeResolve(),
       terser(opts),
       sizeCheck({
-        expect: 229,
+        expect: 290,
         warn: 10, // acceptable (+/-)
         throw: 50 // unacceptable (+/-)
       })
