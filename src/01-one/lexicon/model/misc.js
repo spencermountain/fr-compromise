@@ -21,6 +21,7 @@ export default {
   dit: ['Verb', 'ThirdPerson'],
   // adverb (was MaleAdjective)
   plus: ['Adverb'],
+  moins: ['Adverb'],
   // participles of venir (were MaleAdjective)
   venu: ['PastParticiple'],
   venue: ['PastParticiple'],
@@ -37,7 +38,33 @@ export default {
   'tôt': ['Adverb'],
   ici: ['Adverb'],
   ensemble: ['Adverb'],
+  maintenant: ['Adverb'],
+  'bientôt': ['Adverb'],
+  'déjà': ['Adverb'],
+  dehors: ['Adverb'],
+  // 'près de la gare'
+  'près': ['Adverb'],
+  'auprès': ['Adverb'],
+  // accented prepositions
+  'après': ['Preposition'],
+  'derrière': ['Preposition'],
+  'malgré': ['Preposition'],
+  // adverbial pronoun - 'il y a', 'j'y vais'
+  y: ['Pronoun'],
+  // relative pronoun - 'la femme dont je parle'
+  dont: ['Pronoun'],
+  // the forms of an adjective before a vowel - 'un vieil ami'
+  vieil: ['MaleAdjective'],
+  nouvel: ['MaleAdjective'],
+  bel: ['MaleAdjective'],
+  // 'neuf' is a number in the lexicon, but these are only the adjective
+  neufs: ['MaleAdjective', 'PluralAdjective'],
+  neuve: ['FemaleAdjective'],
+  neuves: ['FemaleAdjective', 'PluralAdjective'],
+  // pouvoir ('peux' was the plural of 'peu')
+  peux: ['FirstPerson', 'PresentTense'],
   // object clitics are pronouns, not possessives
+  se: ['Pronoun', 'Reflexive'],
   me: ['Pronoun'],
   te: ['Pronoun'],
   toi: ['Pronoun'],

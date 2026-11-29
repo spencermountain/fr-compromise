@@ -56,7 +56,7 @@ test('match:', function (t) {
     [`Pour une fille d'Ottawa`, '#Preposition #Determiner #Noun . #Place'],
     // [`Grandie à Ste-Foy`, '#Verb a #Place+'],
     [`D'un père militaire`, 'de un #Noun #Adjective'],
-    [`Et d'une belle fille qui fut sa mère`, '#Conjunction . une #Adjective #Noun #Preposition #Copula #Possessive #Noun'],
+    [`Et d'une belle fille qui fut sa mère`, '#Conjunction . une #Adjective #Noun #Pronoun #Copula #Possessive #Noun'],
     [`Entre deux caisses de bière`, `#Preposition #Value #PluralNoun #Preposition #FemaleNoun`],
     [`Rejoindre la grand-mère`, `#Verb la #Adjective #Noun+`],
 
@@ -75,7 +75,7 @@ test('match:', function (t) {
     ['aperçu', '#Noun'],//overview
     ['apprendre', '#Verb'],//learn
     ['arme', '#Noun'],//weapon
-    ['aspire', '#Adjective'],//aspiring
+    ['aspire', '#Verb'],//aspires
     ['assemblée', '#Noun'],//assembly
     ['atelier', '#Noun'],//workshop
     ['atroce', '#Adjective'],//atrocious
@@ -87,7 +87,7 @@ test('match:', function (t) {
     ['aveugle', '#Adjective'],//blind
     ['bâclé', '#Adjective'],//sloppy
     ['bidon', '#Adjective'],//phony
-    ['bientôt', '#Adjective'],//soon
+    ['bientôt', '#Adverb'],//soon
     ['biscuit', '#Noun'],//biscuit
     ['bizarre', '#Adjective'],//weird
     ['blague', '#Noun'],//joke
@@ -104,7 +104,7 @@ test('match:', function (t) {
     ['chercheur', '#Noun'],//researcher
     ['chevalier', '#Noun'],//knight
     ['chic', '#Adjective'],//swanky
-    ['classe', '#Adjective'],//classy
+    ['classe', '#Noun'],//a class - 'classy' is the rarer reading
     ['cœur', '#Noun'],//heart
     ['colocataire', '#Noun'],//roommate
     ['commerçant', '#Noun'],//tradesman
@@ -122,7 +122,7 @@ test('match:', function (t) {
     ['déduire', '#Verb'],//infer
     ['défaire', '#Verb'],//undo
     ['défaut', '#Noun'],//flaw
-    ['dehors', '#Adjective'],//outdoor
+    ['dehors', '#Adverb'],//outdoor
     ['déjeuner', '#Noun'],//lunch
     // ['demain', '#Noun'],//tomorrow
     ['département', '#Noun'],//department
@@ -161,7 +161,7 @@ test('match:', function (t) {
     ['fâché', '#Adjective'],//angry
     ['facture', '#Noun'],//invoice
     ['fade', '#Adjective'],//bland
-    ['faim', '#Adjective'],//hungry
+    ['faim', '#Noun'],//hunger
     ['fait', '#Noun'],//fact
     ['fatigué', '#Adjective'],//weary
     ['faux', '#Adjective'],//fake
@@ -221,7 +221,7 @@ test('match:', function (t) {
     ['minuscule', '#Adjective'],//tiny
     ['miroir', '#Noun'],//mirror
     ['moche', '#Adjective'],//cheesy
-    ['moins', '#Adjective'],//least
+    ['moins', '#Adverb'],//least
     ['moteur', '#Noun'],//engine
     ['motif', '#Noun'],//pattern
     ['négligent', '#Adjective'],//careless

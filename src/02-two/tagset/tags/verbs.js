@@ -10,9 +10,10 @@ export default {
   Infinitive: {
     aliases: [null, 'Infinitif'],
   },
+  // not a kind of Infinitive, as it is in english - 'fermez' is conjugated, and has a root to find
   Imperative: {
     aliases: [null, 'Impératif'],
-    is: 'Infinitive',
+    is: 'PresentTense',
     not: undefined,
   },
   Gerund: {

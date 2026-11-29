@@ -33,6 +33,9 @@ export default [
     ité: nn, //qualité
     eur: nn,//directeur
     ces: nn,//connaissances
+    // 'pompier', 'cahier', 'trottoir' - the verbs in -ier and -oir are in the lexicon
+    ier: nn,
+    oir: nn,
 
     ées: vb,//énoncées
     ait: vb,//devrait
@@ -53,7 +56,8 @@ export default [
     //4-letter
     ment: rb,
 
-    elle: jj,
+    // 'vaisselle', 'poubelle', 'ficelle' - the adjectives in -elle are longer, below
+    elle: nn,
     bles: jj,
     ales: jj,
     ique: jj,
@@ -85,13 +89,21 @@ export default [
     llant: vb,//détaillant
 
     ouces: jj,//douces
-    elles: jj,
+    elles: nn,//poubelles
+    uelle: jj,//actuelle
+    ielle: jj,//officielle
+    nelle: jj,//personnelle
+    relle: jj,//naturelle
     iques: jj,
     aires: jj,
     euses: jj
   },
   {
     //6-letter
+    uelles: jj,//actuelles
+    ielles: jj,//officielles
+    nelles: jj,//personnelles
+    relles: jj,//naturelles
   },
   {
     //7-letter

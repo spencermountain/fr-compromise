@@ -496,7 +496,6 @@ export default [
   "clément",
   "clérical",
   "cocardier",
-  "cochon",
   "cocu",
   "codé",
   "cognitif",
@@ -1569,7 +1568,6 @@ export default [
   "insoupçonné",
   "inspirant",
   "inspiré",
-  "instant",
   "instantané",
   "instinctif",
   "instructif",
@@ -1634,7 +1632,6 @@ export default [
   "joint",
   "joli",
   "jonché",
-  "joueur",
   "joufflu",
   "jouissif",
   "journalier",
@@ -2150,7 +2147,6 @@ export default [
   "prochain",
   "producteur",
   "productif",
-  "produit",
   "professionnel",
   "profond",
   "programmé",
@@ -2825,7 +2821,6 @@ export default [
   "voilé",
   "volant",
   "volatil",
-  "voleur",
   "volé",
   "votif",
   "voulu",
@@ -2983,8 +2978,7 @@ export default [
   'négligent', //careless
   'moche', //cheesy
   'moche', //chewy
-  'classe', //classy
-  'contrefaits', //counterfeit
+  'contrefait', //counterfeit
   'fou', //crazy
   'nul', //dull
   'hâte', //eager
@@ -2995,21 +2989,17 @@ export default [
   'faux', //fake
   'nul', //floppy
   'fou', //frantic
-  'en or', //gold
   'gras', //greasy
   'nul', //hollow
-  'fait maison', //homemade
   'immature', //immature
   'sous-entendu', //implied
   'insoumis', //insubordinate
   'jaloux', //jealous
   'connu', //known
   'dingue', //kooky
-  'moins', //least
   'fidèle', //loyal
   'doux', //meek
   'nul', //moot
-  'plus', //more
   'proche', //near
   'nouveau', //new
   'gras', //oily
@@ -3020,7 +3010,6 @@ export default [
   'prédateur', //predatory
   'pittoresque', //quaint
   'rouge', //red
-  'peu importe', //regardless
   'pourri', //rotten
   'sauf', //safe
   'même', //same
@@ -3045,7 +3034,6 @@ export default [
   'bizarre', //weird
   'sage', //wise
   'jaune', //yellow
-  'contre', //against
   'atroce', //atrocious
   'autorité', //authoritative
   'chauve', //bald
@@ -3073,12 +3061,9 @@ export default [
   'drôle', //funny
   'sombre', //gloomy
   'honnête', //honest
-  'faim', //hungry
   'fou', //insane
   'connu', //known
-  'moins', //least
   'obligatoire', //mandatory
-  'plus', //more
   'nouveau', //new
   'notoire', //notorious
   'ordonné', //orderly
@@ -3112,14 +3097,11 @@ export default [
   'digne', //worthy
   'jaune', //yellow
   'jeune', //young
-  'au dessus', //above
   'fâché', //angry
-  'aspire', //aspiring
   'autorité', //authoritative
   'réveillé', //awake
   'chauve', //bald
   'aimé', //beloved
-  'au delà', //beyond
   'nul', //blank
   'aveugle', //blind
   'calculé', //calculated
@@ -3132,11 +3114,9 @@ export default [
   'sympa', //enjoyable
   'écolo', //environmental
   'exonéré', //exempt
-  'à la mode', //fashionable
   'gros', //fat
   'souple', //flexible
   'aime', //fond
-  'en avance', //forward
   'drôle', //funny
   'sombre', //gloomy
   'gris', //gray
@@ -3149,17 +3129,14 @@ export default [
   'mathématicien', //mathematical
   'maximum', //maximum
   'doux', //meek
-  'en désordre', //messy
   'nul', //moot
   'proche', //near
   'nul', //needless
   'nouveau', //new
-  'quand même', //nonetheless
   'notoire', //notorious
   'nouveau', //novel
   'bizarre', //odd
   'ordonné', //orderly
-  'dehors', //outdoor
   'tranquille', //peaceful
   'philosophe', //philosophical
   'pitié', //pitiful
@@ -3187,8 +3164,6 @@ export default [
   'fidèle', //trusty
   'moche', //ugly
   'inconstitutionnel', //unconstitutional
-  'sous', //under
-  'à venir', //upcoming
   'nul', //useless
   'fatigué', //weary
   'bizarre', //weird
@@ -3197,4 +3172,107 @@ export default [
   'efficace', //workable
   'jaune', //yellow
   'jeune', //young
+  // common ones that were missing
+  'mauvais',
+  'vieux',
+  'bas',
+  'mou',
+  'faible',
+  'pauvre',
+  'calme',
+  'libre',
+  'vide',
+  'sale',
+  'moderne',
+  'solide',
+  'fragile',
+  'mince',
+  'maigre',
+  'humide',
+  'autre',
+  'certain',
+  'bête',
+  'superbe',
+  'immense',
+  'vaste',
+  'étrange',
+  'ferme',
+  'facile',
+  'difficile',
+  'utile',
+  'inutile',
+  'sérieux',
+  'heureux',
+  'délicieux',
+  'dangereux',
+  'magnifique',
+  'agréable',
+  'confortable',
+  'possible',
+  'impossible',
+  'terrible',
+  'horrible',
+  'aimable',
+  // -ais, -ois and other masculine forms that end in -s
+  'français',
+  'anglais',
+  'épais',
+  'japonais',
+  'portugais',
+  'irlandais',
+  'écossais',
+  'hollandais',
+  'polonais',
+  'niais',
+  'chinois',
+  'suédois',
+  'danois',
+  'québécois',
+  'courtois',
+  'sournois',
+  'bourgeois',
+  'divers',
+  'inclus',
+  'las',
+  'roux',
+  'banal',
+  // common adjectives that were missing
+  'bilingue',
+  'tiède',
+  'pâle',
+  'terne',
+  'beige',
+  'splendide',
+  'idéal',
+  'lisse',
+  'régional',
+  'joueur',
+  'voleur',
+  'creux',
+  'rugueux',
+  'double',
+  'courageux',
+  'nécessaire',
+  'précis',
+  'acide',
+  'mixte',
+  'absurde',
+  'acceptable',
+  'adorable',
+  'aigre',
+  'ample',
+  'antique',
+  'apte',
+  'authentique',
+  'automatique',
+  'capable',
+  'célibataire',
+  'chouette',
+  'classique',
+  'comestible',
+  'comique',
+  'complexe',
+  'contraire',
+  'coupable',
+  'dense',
 ]

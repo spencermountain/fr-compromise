@@ -6,7 +6,8 @@ export default [
   'mai', // - May
   'juin', // - June
   'juillet', // - July
-  'aout', // - August
+  'août', // - August
+  'aout',
   'septembre', // -September
   'octobre', // - October
   'novembre', // - November

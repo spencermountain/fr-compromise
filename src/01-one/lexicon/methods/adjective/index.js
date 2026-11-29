@@ -5,10 +5,9 @@ const fRev = reverse(model.adjective.female)
 const pRev = reverse(model.adjective.plural)
 const fpRev = reverse(model.adjective.femalePlural)
 
-// gaps in the suffix-thumb model
+// kept out of the suffix-thumb model, where it turns 'pluvieux' into 'pluvieille'
 const femIrregular = {
   vieux: 'vieille',
-  mou: 'molle',
 }
 const femIrregularRev = Object.entries(femIrregular).reduce((h, [k, v]) => {
   h[v] = k

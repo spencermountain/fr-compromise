@@ -30,6 +30,7 @@ import uncountables from './nouns/uncountables.js'
 import nouns from './nouns/nouns.js'
 
 import masc from './adjectives/masc.js'
+import secondary from './adjectives/secondary.js'
 
 import dates from './dates/dates.js'
 import months from './dates/months.js'
@@ -41,6 +42,7 @@ import currencies from './misc/currencies.js'
 import expressions from './misc/expressions.js'
 import determiners from './misc/determiners.js'
 import prepositions from './misc/prepositions.js'
+import questionWords from './misc/questionWords.js'
 //add-in the generic, flat word-lists
 const data = [
   [firstnames, 'FirstName'],
@@ -78,6 +80,7 @@ const data = [
   [expressions, 'Expression'],
   [determiners, 'Determiner'],
   [prepositions, 'Preposition'],
+  [questionWords, 'QuestionWord'],
 
   [dates, 'Date'],
   [months, 'Month'],
@@ -93,6 +96,14 @@ for (let i = 0; i < data.length; i++) {
     lex[list[o]] = data[i][1]
   }
 }
+
+// an adjective that lost its word to another list keeps its adjective reading, as a second tag -
+// 'bref' is an adverb, and 'fin' is a noun - but 'une brève visite', 'des tranches fines'
+masc.concat(secondary).forEach(word => {
+  if (lex[word] !== 'MaleAdjective' && !Array.isArray(lex[word])) {
+    lex[word] = [lex[word], 'AdjectiveToo'].filter(tag => tag)
+  }
+})
 
 export default lex
 // console.log(Object.keys(lex).length);

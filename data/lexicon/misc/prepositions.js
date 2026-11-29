@@ -5,11 +5,9 @@ export default [
   'lorsqu',
   'puisqu',
   'quoiqu',
-  'pourquoi',
   'quelqu',
   'quoique',
 
-  'y',// -?
 
   'de', 'du', 'des',
   // no unaccented 'a' here - that's the verb avoir. 'à' is listed below

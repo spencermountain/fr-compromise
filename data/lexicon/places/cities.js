@@ -17,5 +17,12 @@ export default [
   'salvador',
   'santiago',
   'sydney',
+  'montréal',
+  'bruxelles',
+  'genève',
+  'marseille',
+  'lyon',
+  'bordeaux',
+  'québec',
   // 'sana\'a',
 ]
