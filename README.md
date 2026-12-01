@@ -1,7 +1,7 @@
 <div align="center">
   <img height="15px" src="https://user-images.githubusercontent.com/399657/68221862-17ceb980-ffb8-11e9-87d4-7b30b6488f16.png"/>
   <div><b>fr-compromise</b></div>
-  <img width="300" height="8" alt="" src="https://github.com/user-attachments/assets/639e7150-fd1c-4358-a5f2-8d1499631a6a" />
+  <img width="450" height="8" alt="image" src="https://github.com/user-attachments/assets/e8a486b7-d0b5-4247-b6e1-d7e7f3809e32" />
   <!--<img src="https://user-images.githubusercontent.com/399657/68222691-6597f180-ffb9-11e9-8a32-a7f38aa8bded.png"/>-->
   <div>linguistique computationnelle modeste</div>
   <div><code>npm install fr-compromise</code></div>
@@ -10,7 +10,6 @@
        travaux en cours! • work-in-progress!  
     </sub>
   </div>
-  <img height="25px" src="https://user-images.githubusercontent.com/399657/68221862-17ceb980-ffb8-11e9-87d4-7b30b6488f16.png"/>
 </div>
 
 <div align="center">
@@ -22,7 +21,7 @@
     <img src="https://codecov.io/gh/spencermountain/fr-compromise/branch/master/graph/badge.svg" />
   </a> -->
   <a href="https://bundlephobia.com/result?p=fr-compromise">
-    <img src="https://img.shields.io/bundlephobia/min/fr-compromise"/>
+    <img src="https://badgen.net/bundlejs/min/fr-compromise"/>
   </a>
   </div>
   <div align="center">
